@@ -1,0 +1,234 @@
+/* ============================= */
+/* ШАПКА */
+/* ============================= */
+
+.headerPurposeBooks {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 27px;
+
+    width: 100%;
+    padding: 5px 0 15px 48px;
+}
+
+.titlePurposeBooks {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 14px;
+
+    padding-right: 24px;
+    border-right: 1px solid #383838;
+}
+
+.titlePurposeBooks .anticon {
+    font-size: 38px;
+    color: #5674ec;
+}
+
+.titlePurposeBooks .ant-typography {
+    margin: 0;
+    font-size: 25px;
+    font-weight: 600;
+    color: #f0f0f0;
+}
+
+/* ============================= */
+/* ВЫБОР ГОДА */
+/* ============================= */
+
+.yearPurposeBooks {
+    width: 100px;
+}
+
+.yearPurposeBooks .ant-select-selector {
+    background: #1c1c1e !important;
+    border: 1px solid #383838 !important;
+    border-radius: 8px !important;
+    height: 38px !important;
+    align-items: center;
+}
+
+.yearPurposeBooks .ant-select-selection-item {
+    color: #e5e5e5;
+}
+
+/* ============================= */
+/* РАЗДЕЛИТЕЛЬ */
+/* ============================= */
+
+.divPurpose {
+    border-bottom: 1px solid #383838;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* ============================= */
+/* СТАТИСТИКА */
+/* ============================= */
+
+.staticPurposeBooks {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+
+    width: 100%;
+    gap: 24px;
+}
+
+/* Карточки статистики */
+
+.statPurposeCard {
+    width: 384px;
+    min-width: 300px;
+    flex: 0 1 384px;
+
+    min-height: 143px;
+
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+
+.statPurposeCard .ant-card-body {
+    height: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* Содержимое карточек */
+
+.cardPurposeBooks {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+
+    height: 100%;
+}
+
+/* Текст статистики */
+
+.cardTextPurpose {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+.cardTextPurpose .ant-typography {
+    margin: 0 0 12px;
+}
+
+.reading-months {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.reading-month-card {
+    background: #1c1c1e !important;
+    border: 1px solid #333 !important;
+    color: white;
+}
+
+.reading-month-card .ant-card-head {
+    border-bottom: 1px solid #333;
+    color: white;
+}
+
+.reading-month-card .ant-card-head-title {
+    color: white;
+}
+
+.reading-book {
+    padding: 12px 0;
+    border-bottom: 1px solid #333;
+    position: relative;
+}
+
+.reading-book .ant-btn {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.reading-book:last-child {
+    border-bottom: none;
+}
+
+.reading-book-name {
+    color: #fff;
+    font-weight: 500;
+}
+
+.reading-book-author {
+    color: #999;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.reading-book-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: #999;
+    font-size: 12px;
+}
+
+.reading-modal .ant-modal-content {
+    background: #1c1c1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+}
+
+.reading-modal .ant-modal-header {
+    background: transparent;
+}
+
+.reading-modal .ant-modal-title {
+    color: #fff;
+}
+
+.reading-modal .ant-modal-close {
+    color: #999;
+}
+
+.reading-modal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.reading-modal-list {
+    max-height: 450px;
+    overflow-y: auto;
+}
+
+.reading-modal-book {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 4px;
+    border-bottom: 1px solid #333;
+}
+
+.reading-modal-book-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.reading-modal-book .ant-btn-primary {
+    background: #398bff;
+}
+
+.reading-modal-book .ant-btn-primary:hover {
+    background: #5ba0ff !important;
+}

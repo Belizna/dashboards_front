@@ -40,6 +40,8 @@ import PageAdminsBooks from './pages/books/adminsBooks/PageAdminsBooks';
 import PageBookmarks from './pages/books/bookmarks/PageBookmarks';
 import PageMirf from './pages/books/mirf/PageMirf';
 import PageExpense from './pages/expense/pageExpense';
+import PagePiggy from './pages/expense/pagePiggy';
+import PagePurposeBooks from './pages/books/purposeBooks/pagePurposeBooks';
 
 const { Sider, Content } = Layout;
 
@@ -116,6 +118,7 @@ const App = () => {
                 <Route path='/chart_credit' element={<PageChartCredit />} exact />
                 <Route path='/purpose' element={<PagePurpose />} exact />
                 <Route path='/expense' element={<PageExpense />} exact />
+                <Route path='/piggy' element={<PagePiggy />} exact />
 
                 <Route path="/books/:name_book" element={<PageBooks url={"/books/heresy_horus"} />} exact />
                 <Route path='/write_books/:name_book' element={<PageWriteBooks url={"/books/write_books"} />} exact />
@@ -124,7 +127,7 @@ const App = () => {
                 <Route path="/booksdiff/:name_book" element={<PageBooks url={"/books"} />} exact />
                 <Route path="/bookmarks" element={<PageBookmarks />} exact />
                 <Route path='/write_booksdiff/:name_book' element={<PageWriteBooks url={"/books/write_diff_books"} />} exact />
-
+                <Route path='/purposebooks' element={<PagePurposeBooks year={currentYear} />} exact />
                 <Route path='/games/:library_name' element={<PageGamesLibrary />} exact />
                 <Route path='/chart_games' element={<PageGamesLibraryCharts />} exact />
 
