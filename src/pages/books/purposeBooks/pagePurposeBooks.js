@@ -218,6 +218,8 @@ export default function PagePurposeBooks({ year }) {
                 })}
             </div>
 
+            <div className="divPurpose" />
+
             <Modal
                 title="Добавить книгу"
                 open={modalVisible}

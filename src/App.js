@@ -42,6 +42,7 @@ import PageMirf from './pages/books/mirf/PageMirf';
 import PageExpense from './pages/expense/pageExpense';
 import PagePiggy from './pages/expense/pagePiggy';
 import PagePurposeBooks from './pages/books/purposeBooks/pagePurposeBooks';
+import PagePurposeGames from './pages/games/purposeGames/pagePurposeGames';
 
 const { Sider, Content } = Layout;
 
@@ -128,6 +129,7 @@ const App = () => {
                 <Route path="/bookmarks" element={<PageBookmarks />} exact />
                 <Route path='/write_booksdiff/:name_book' element={<PageWriteBooks url={"/books/write_diff_books"} />} exact />
                 <Route path='/purposebooks' element={<PagePurposeBooks year={currentYear} />} exact />
+                <Route path='/purposegames' element={<PagePurposeGames year={currentYear} />} exact />
                 <Route path='/games/:library_name' element={<PageGamesLibrary />} exact />
                 <Route path='/chart_games' element={<PageGamesLibraryCharts />} exact />
 
