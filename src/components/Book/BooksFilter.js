@@ -230,8 +230,14 @@ const BooksFilter = () => {
       editable: true,
     },
     {
-      title: 'Отображение',
+      title: 'Покупка',
       dataIndex: 'active',
+      width: '10%',
+      editable: true,
+    },
+    {
+      title: 'Чтение',
+      dataIndex: 'active_read',
       width: '10%',
       editable: true,
     },
@@ -278,7 +284,7 @@ const BooksFilter = () => {
       ...col,
       onCell: (record) => ({
         record,
-        inputType: col.dataIndex === 'active' ? 'select' : 'text',
+        inputType: col.dataIndex === 'active' ? 'select' : col.dataIndex === 'active_read' ? 'select' : 'text',
         dataIndex: col.dataIndex,
         title: col.title,
         editing: isEditing(record),
@@ -292,7 +298,8 @@ const BooksFilter = () => {
       _id: Math.random(),
       compilation: '',
       key: '',
-      active: 'Да'
+      active: 'Да',
+      active_read: 'Да'
     };
     setData([...data, newData])
     edit(newData)

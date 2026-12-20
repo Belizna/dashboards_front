@@ -1,0 +1,540 @@
+/* ============================= */
+/* ОСНОВНАЯ СТРАНИЦА */
+/* ============================= */
+
+.pagePiggy {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    color: #e8eaf0;
+}
+
+/* ============================= */
+/* ШАПКА */
+/* ============================= */
+
+.pagePiggy-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.pagePiggy-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pagePiggy-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 25px;
+    font-weight: 600;
+    color: #e8eaf0;
+}
+
+.pagePiggy-title .anticon {
+    color: #5797f5;
+    font-size: 27px;
+}
+
+.pagePiggy-subtitle {
+    color: #9299a8;
+    font-size: 14px;
+    padding-left: 40px;
+}
+
+.pagePiggy-header .ant-btn-primary {
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+/* ============================= */
+/* СТАТИСТИКА */
+/* ============================= */
+
+.headerPiggyBank-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+.headerPiggyBank-card.ant-card {
+    background: #1c1c1e !important;
+    border: 1px solid #2c323e;
+    border-radius: 10px;
+}
+
+.headerPiggyBank-card .ant-card-body {
+    padding: 18px 20px;
+}
+
+.headerPiggyBank-card-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.headerPiggyBank-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: #222f43;
+    color: #5797f5;
+    font-size: 21px;
+}
+
+.headerPiggyBank-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.headerPiggyBank-card-info span {
+    color: #969eae;
+    font-size: 13px;
+}
+
+.headerPiggyBank-card-info strong {
+    color: #e8eaf0;
+    font-size: 21px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ============================= */
+/* ОСНОВНОЙ КОНТЕНТ */
+/* ============================= */
+
+.pagePiggy-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(380px, 0.85fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* ============================= */
+/* КОПИЛКИ */
+/* ============================= */
+
+.pagePiggy-banks {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-content: start;
+}
+
+.pagePiggy-bank-card.ant-card {
+    background: #1c1c1e !important;
+    border: 1px solid #303746;
+    border-radius: 11px;
+    min-width: 0;
+}
+
+.pagePiggy-bank-card .ant-card-body {
+    padding: 15px 17px;
+}
+
+.pagePiggy-bank-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.pagePiggy-bank-heading strong {
+    font-size: 16px;
+    font-weight: 600;
+    color: #e8eaf0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pagePiggy-bank-heading .ant-btn {
+    color: #929bad;
+    font-size: 20px;
+}
+
+.pagePiggy-bank-heading .ant-btn:hover {
+    color: #5797f5 !important;
+    background: #252d3a !important;
+}
+
+/* ============================= */
+/* СВИНКА */
+/* ============================= */
+
+.pagePiggy-bank-visual {
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+/* ============================= */
+/* НИЖНЯЯ ЧАСТЬ КАРТОЧКИ */
+/* ============================= */
+
+.pagePiggy-bank-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 11px;
+    border-top: 1px solid #2c323e;
+}
+
+.pagePiggy-bank-deadline {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #929bad;
+    font-size: 12px;
+    min-width: 0;
+}
+
+.pagePiggy-bank-deadline .anticon {
+    font-size: 15px;
+    flex-shrink: 0;
+}
+
+.pagePiggy-bank-footer .ant-btn {
+    color: #aab4c6;
+    font-size: 12px;
+    padding: 0 5px;
+}
+
+.pagePiggy-bank-footer .ant-btn:hover {
+    color: #5797f5 !important;
+}
+
+/* ============================= */
+/* ДОБАВИТЬ КОПИЛКУ */
+/* ============================= */
+
+.pagePiggy-add-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-height: 300px;
+    padding: 25px;
+    background: #151a22;
+    border: 1px dashed #4776b6;
+    border-radius: 11px;
+    color: #aeb8ca;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.pagePiggy-add-card:hover {
+    background: #1b2431;
+    border-color: #5797f5;
+}
+
+.pagePiggy-add-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    border-radius: 50%;
+    background: #202b3b;
+    color: #5797f5;
+    font-size: 25px;
+}
+
+.pagePiggy-add-card strong {
+    font-size: 17px;
+    color: #dce2ed;
+}
+
+.pagePiggy-add-card span {
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+    color: #929bad;
+}
+
+.pagePiggy-empty {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 40px 20px;
+    background: #1c1c1e !important;
+    border: 1px solid #303746;
+    border-radius: 11px;
+}
+
+/* ============================= */
+/* ИСТОРИЯ ОПЕРАЦИЙ */
+/* ============================= */
+
+.pagePiggy-history.ant-card {
+    background: #1c1c1e !important;
+    border: 1px solid #303746;
+    border-radius: 11px;
+    min-width: 0;
+    height: 100%;
+}
+
+.pagePiggy-history .ant-card-body {
+    padding: 19px;
+}
+
+.pagePiggy-history-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #2c323e;
+}
+
+.pagePiggy-history-heading>div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pagePiggy-history-heading .anticon {
+    color: #5797f5;
+    font-size: 22px;
+}
+
+.pagePiggy-history-heading strong {
+    font-size: 19px;
+    color: #e8eaf0;
+}
+
+.pagePiggy-history-count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 27px;
+    height: 27px;
+    padding: 0 7px;
+    border-radius: 14px;
+    background: #252f40;
+    color: #83b1f8;
+    font-size: 12px;
+}
+
+/* Фильтры */
+
+.pagePiggy-history-filters {
+    display: flex;
+    gap: 10px;
+    padding: 15px 0;
+}
+
+.pagePiggy-history-filters .ant-select {
+    min-width: 0;
+    flex: 1;
+}
+
+.pagePiggy-history-filters .ant-select-selector {
+    background: #202630 !important;
+    border-color: #303746 !important;
+    color: #dce2ed !important;
+}
+
+/* Список */
+
+.pagePiggy-history-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.pagePiggy-transaction {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 2px;
+    border-bottom: 1px solid #2c323e;
+    min-width: 0;
+}
+
+.pagePiggy-transaction-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.pagePiggy-transaction-icon.is-deposit {
+    background: #174b3b;
+    color: #35cf9a;
+}
+
+.pagePiggy-transaction-icon.is-withdrawal {
+    background: #4a2933;
+    color: #f06b7b;
+}
+
+.pagePiggy-transaction-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    flex: 1;
+}
+
+.pagePiggy-transaction-info strong {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #dce2ed;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.pagePiggy-transaction-info span {
+    color: #8993a5;
+    font-size: 12px;
+}
+
+.pagePiggy-transaction-info small {
+    color: #7f899b;
+    font-size: 11px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pagePiggy-transaction-amount {
+    flex-shrink: 0;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pagePiggy-transaction-amount.is-deposit {
+    color: #35cf9a;
+}
+
+.pagePiggy-transaction-amount.is-withdrawal {
+    color: #f06b7b;
+}
+
+/* ============================= */
+/* МОДАЛЬНЫЕ ОКНА */
+/* ============================= */
+
+.pagePiggy-modal .ant-modal-content {
+    background: #1c1c1e !important;
+    border: 1px solid #303746;
+}
+
+.pagePiggy-modal .ant-modal-header {
+    background: transparent;
+}
+
+.pagePiggy-modal .ant-modal-title {
+    color: #e8eaf0;
+    font-size: 18px;
+}
+
+.pagePiggy-modal .ant-modal-close {
+    color: #929bad;
+}
+
+.pagePiggy-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.pagePiggy-form label {
+    margin-top: 8px;
+    color: #aab3c2;
+    font-size: 13px;
+}
+
+.pagePiggy-form .ant-input,
+.pagePiggy-form .ant-input-number,
+.pagePiggy-form .ant-picker {
+    background: #202630;
+    border-color: #303746;
+    color: #e8eaf0;
+}
+
+.pagePiggy-form .ant-input-number-input,
+.pagePiggy-form .ant-picker-input>input {
+    color: #e8eaf0;
+}
+
+.pagePiggy-number-input {
+    width: 100%;
+}
+
+.pagePiggy-available {
+    color: #929bad;
+    font-size: 12px;
+}
+
+/* ============================= */
+/* АДАПТИВНОСТЬ */
+/* ============================= */
+
+@media (max-width: 1250px) {
+    .pagePiggy-content {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pagePiggy-history {
+        height: auto !important;
+    }
+}
+
+@media (max-width: 1000px) {
+    .headerPiggyBank-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .pagePiggy-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pagePiggy-banks {
+        grid-template-columns: 1fr;
+    }
+
+    .headerPiggyBank-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .pagePiggy-history-filters {
+        flex-direction: column;
+    }
+
+    .pagePiggy-transaction {
+        flex-wrap: wrap;
+    }
+
+    .pagePiggy-transaction-amount {
+        margin-left: 55px;
+    }
+}
